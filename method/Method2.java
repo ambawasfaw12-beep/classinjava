@@ -60,8 +60,8 @@ public class Method2 {
 
     public static void main(String[] args) {
 
-        // long factorialOf = factorial(4);
-        // System.out.println(factorialOf);
+         long factorialOf = factorial(21);
+        System.out.println(factorialOf);
 
         // boolean even = isEven(17);
         // System.out.println(even);
@@ -74,14 +74,14 @@ public class Method2 {
 
         // printTime(3725);
 
-        String s1 = new  String("hi");
-        String s2 = s1;
-        System.out.println(s2== s1);
+        // String s1 = new String("hi");
+        // String s2 = s1;
+        // System.out.println(s2 == s1);
 
         // String[] str = new String[30];
 
         // for (int i = 0; i < 30; i++) {
-        //     str[i] = fizzBuzz(i);
+        //     str[i] = fizzBuzz(i + 1);
         // }
 
         // for (String string : str) {
