@@ -1,3 +1,4 @@
+package array;
 public class Arraysreversing {
     public static void main(String[] args) {
 
