@@ -1,27 +1,32 @@
-class Generic<T> {
-    private T item;
+class Generic<T, G> {
+    private T name;
+    private G age;
 
-    Generic(T item) {
-        this.item = item;
+    Generic(T name) {
+        this.name = name;
     }
 
-    public T getItem() {
-        return item;
+    Generic(T name, G age) {
+        this(name);
+        this.age = age;
+    }
+
+    public void  getItem() {
+       System.out.println(name);
+       System.out.println(age);
     }
 }
 
 public class MainGeneric {
 
     public static void main(String[] args) {
-        Generic<String> name = new Generic<String>("yoseph");
 
-        Generic<Integer> age = new Generic<Integer>(20);
+        Generic<String, Integer> name = new Generic<>("yoseph");
 
-        Generic<Double> cgpa = new Generic<Double>(3.5);
+        Generic<String, Integer> age = new Generic<>("alemu", 20);
 
-        System.out.println(name.getItem());
-        System.out.println(age.getItem());
-        System.out.println(cgpa.getItem());
+        name.getItem();
+        age.getItem();
 
     }
 }
